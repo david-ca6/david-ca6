@@ -92,4 +92,3 @@ FR/EN<br>
 </a>
 <br><br>
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J712L3R8)
