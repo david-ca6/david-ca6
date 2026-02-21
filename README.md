@@ -24,7 +24,7 @@ If you've taken public transit in a major US/EU city, there's a good chance you'
 ### Open Source
 
 - ⏱️ [VodTS](https://github.com/david-ca6/VodTS) — Timestamp tool for YouTube and Twitch VOD workflows.
-- 💬 [OpenCaptions](https://github.com/david-ca6/Resolve) — Free and open Subtitle-to-Text+ tool for DaVinci Resolve.
+- 💬 [OpenCaptions](https://github.com/david-ca6/Resolve-OpenCaptions) — Free and open Subtitle-to-Text+ tool for DaVinci Resolve.
 - 🎥 [OBSST](https://github.com/david-ca6/OBSST) — Scene switching for OBS with a single Stream Deck button.
 
 ### Archive
