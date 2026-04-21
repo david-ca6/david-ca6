@@ -34,6 +34,7 @@ If you've taken public transit in a major US/EU city, there's a good chance you'
 
 ## Writing
 
+- [I Built a Benchmark to Catch AI Lying, Then Used It on VTuber Trivia](https://substack.com/home/post/p-194832726)
 - [LLMs ARE JUST A FUCKING TOOL so stop using it as a lobotomy](https://substack.com/home/post/p-186329641)
 - [Do Lemons Dream of Vibe Coding?](https://ca6.dev/blog/2025-11-16_do_lemons_dream_of_vibe_coding/)
 - [X.com, The Automated Privacy Leak Machine](https://ca6.dev/blog/2025-11-06_X_com_The_Automated_Privacy_Leak_Machine/)
