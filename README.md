@@ -71,4 +71,5 @@ If you're building in embedded systems, tooling, or creator workflows, I'm alway
 ---
 
 Notes about my repos, most of my repo are near 100% hand coded, some can include tab completion, but unless specified they are not `vibe coded`, 
-any repo that is `vibe coded` will be tagged with [AI SLOP] at the end of the description, and a disclaimer near the top of the readme file.
+any repo that is `vibe coded` will be tagged with `[AI SLOP]` at the end of the description, a disclaimer near the top of the readme file, with a GLWTS(Good Luck With That Shit) license.
+
