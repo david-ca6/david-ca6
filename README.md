@@ -67,3 +67,8 @@ If you're building in embedded systems, tooling, or creator workflows, I'm alway
 ---
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J712L3R8)
+
+---
+
+Notes about my repos, most of my repo are near 100% hand coded, some can include tab completion, but unless specified they are not `vibe coded`, 
+any repo that is `vibe coded` will be tagged with [AI SLOP] at the end of the description, and a disclaimer near the top of the readme file.
