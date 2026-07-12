@@ -2,9 +2,7 @@
 
 **Firmware Engineer • Embedded Systems • Open Source Builder**
 
-I design reliable embedded products and build practical software around them: developer tooling, automation scripts, media workflows, and backend services.
-
-If you've taken public transit in a major US/EU city, there's a good chance you've interacted with products I helped develop.
+Embedded firmware developer with 10 years of experience in C, Go, ARM, HCS12, data tools, and resource-constrained systems.
 
 ---
 
