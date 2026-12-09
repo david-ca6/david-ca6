@@ -15,10 +15,6 @@ Embedded firmware developer with 10 years of experience in C, Go, ARM, HCS12, da
 
 ## Featured Projects
 
-### SaaS
-
-- ✂️ [ClipIt](https://clipit.ca6.dev) — Chat analysis tool for VTuber clippers. Visualize chat activity, search keywords, and find interesting moments faster.
-
 ### Open Source
 
 - ⏱️ [VodTS](https://github.com/david-ca6/VodTS) — Timestamp tool for YouTube and Twitch VOD workflows.
